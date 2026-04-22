@@ -1,5 +1,5 @@
 
-  # Untitled
+  # TrustLens AI
 
   This is a code bundle for Untitled. The original project is available at https://www.figma.com/design/aCnPoGuLioFdNBlcTVc0JC/Untitled.
 
